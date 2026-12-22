@@ -1,5 +1,4 @@
-# ⚡ Electric Vehicle Cost Analysis & Prediction
-
+# ⚡ EV TCO Advisor — Total Cost of Ownership & ML Price Predictor
 A lightweight, open-source web application for analyzing and predicting the cost of electric vehicles (EVs) using machine learning. This app simplifies EV data exploration, provides user management, and predicts EV prices based on technical specifications.
 
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -118,7 +117,7 @@ We welcome contributions! 🚀
 1. Fork this repository.
 2. Clone your fork:
    ```bash
-   git clone https://github.com/your-username/ev-price-predictor.git
+   git clone https://github.com/your-username/ev-tco-advisor.git
    ```
 3. Create a new branch:
    ```bash
